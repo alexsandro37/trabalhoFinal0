@@ -34,7 +34,7 @@ public class LoginView extends javax.swing.JFrame {
         jLabel2.setText("EMAIL");
 
         jLabel3.setFont(new java.awt.Font("Tw Cen MT Condensed Extra Bold", 1, 18)); // NOI18N
-        jLabel3.setText("SENHA");
+        jLabel3.setText("senha");
 
         txtEmail.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
